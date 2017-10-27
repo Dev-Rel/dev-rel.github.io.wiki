@@ -5,8 +5,9 @@ In order to quick start with tests and implemention of myPOS checkout API you ne
 2.	SID: 000000000000010
 3.	Wallet number: 61938166610
 4.	POST Parameters Example
-5.	Test Scenarios
-Details for all points above can be found at AppendixII
+5.	Test Scenarios  
+
+
 In order to sign up as an myPOS Checkout API merchant and start using the Payment Gateway, you need to have:
 1.	Business myPOS Account
 2.	Activated online store at myPOS Business account
